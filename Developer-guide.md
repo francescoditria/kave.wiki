@@ -30,7 +30,7 @@ Input: a key, an attribute, a value, and an entity<br>
 Output: the set of values for that key, that attribute, and that entity 
 
 ### public String save()
-Saves the in-memory data into a file
+Saves the in-memory database into a file
 
 ### public boolean open(String lastHash)
 Input: a hash string
