@@ -14,6 +14,9 @@
 `put A1 lastname Lucas Person`<br>
 `Putting key: a1, attribute: lastname, value: lucas, entity: person`<br>
 `ready>`<br>
+`get A1 lastname Person`<br>
+`Lucas`<br>
+`ready>`<br>
 `save database`<br>
 `Saving database`<br>
 `Database hash is b1177c34b173612017cb40607ef44abfd021fd0c`<br>
