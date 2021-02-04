@@ -1,3 +1,5 @@
+
+***
 ### use database _dbname_
 starts a new instance of an in-memory database having _dbname_ as a name<br>
 Example `use database example`
@@ -38,5 +40,5 @@ returns the set of the entities
 given an _entity_, returns all the keys of that entity
 
 ### get attributes _entity_ _key_
-given an _entity _and a _key_, returns all the attributes for that key
+given an _entity_ and a _key_, returns all the attributes for that key
 
