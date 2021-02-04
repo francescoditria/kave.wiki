@@ -1,5 +1,5 @@
 ### use database _dbname_
-starts a new instance of an in-memory database having name _dbname_<br>
+starts a new instance of an in-memory database having _dbname_ as a name<br>
 Example `use database example`
 
 ### save database
@@ -29,12 +29,14 @@ deletes a tuple identified by the tuple composed of _key_,_attribute_, _value_, 
 updates the tuple identified by the tuple composed of _key_,_attribute_, _oldvalue_, and _entity_ by replacing _oldvalue_ with _newvalue_
 
 ### get _key_ _attribute_ _entity_
+given a _key_, an _attribute_, and an _entity_, return a value(s)
 
 ### get entities
+returns the set of the entities
 
 ### get keys _entity_
-
+given an _entity_, returns all the keys of that entity
 
 ### get attributes _entity_ _key_
-
+given an _entity _and a _key_, returns all the attributes for that key
 
