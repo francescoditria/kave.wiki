@@ -1,3 +1,3 @@
 # kave wiki
-user guide
-developer guide
+* [User guide](https://github.com/francescoditria/kave/wiki/User-guide)
+* Developer guide
