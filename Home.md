@@ -1,3 +1,3 @@
 # kave wiki
-* [User guide](https://github.com/francescoditria/kave/wiki/User-guide)
-* Developer guide
+Author: Francesco Di Tria
+key-attribute-value-entity (kave) is a database engine for no-sql databases based on an extension of the key-value logical model.
