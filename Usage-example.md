@@ -25,7 +25,7 @@
 `Bye`<br>
 
 ### Session 2
-`Starting kave 1.1`<br>
+`Starting kave`<br>
 `Type <bye> to quit`<br>
 `ready>`<br>
 `use database example`<br>
@@ -36,4 +36,6 @@
 `ready>`<br>
 `get A1 lastname Person`<br>
 `lucas`<br>
-`ready>`
+`ready>`<br>
+`bye`<br>
+`Bye`<br>
