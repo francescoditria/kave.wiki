@@ -14,3 +14,4 @@
 `{`<br>
 	`System.out.println(al.get(i));`<br>
 `}`<br>
+`db.save();`
