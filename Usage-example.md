@@ -24,3 +24,16 @@
 `bye`<br>
 `Bye`<br>
 
+### Session 2
+`Starting kave 1.1`<br>
+`Type <bye> to quit`<br>
+`ready>`<br>
+`use database example`<br>
+`Using database example`<br>
+`ready>`<br>
+`open database b1177c34b173612017cb40607ef44abfd021fd0c`<br>
+`Database open`<br>
+`ready>`<br>
+`get A1 lastname Person`<br>
+`lucas`<br>
+`ready>`
