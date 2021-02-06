@@ -33,9 +33,9 @@ Output: the set of values for that key, that attribute, and that entity
 Saves the in-memory database into a file
 
 ### public boolean open(String lastHash)
-Input: a hash string
+Input: a hash string<br>
 Opens the file and verifies integrity by hash and then, if true, loads data into memory.
 
 ### public void reset()
-deletes the in-memory database and the associated file
+Deletes the in-memory database and the associated file
 
